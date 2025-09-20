@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beli Asuransi Mobil - AsuransiKita</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-body">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">AsuransiKita</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="detail-container">
+            <h2>Formulir Asuransi Mobil</h2>
+            <p>Silahkan lengkapi data di bawah ini untuk menghitung premi Anda.</p>
+
+            <form id="carInsuranceForm" class="purchase-form">
+                <div class="form-group">
+                    <label for="carBrand">Merk Mobil</label>
+                    <input type="text" id="carBrand" required>
+                </div>
+                <div class="form-group">
+                    <label for="carYear">Tahun Pembuatan</label>
+                    <input type="number" id="carYear" placeholder="contoh: 2020" required>
+                </div>
+                <div class="form-group">
+                    <label for="carPrice">Harga Mobil (Rp)</label>
+                    <input type="number" id="carPrice" placeholder="contoh: 150000000" required>
+                </div>
+                <div class="form-group">
+                    <label for="plateNumber">Nomor Plat Mobil</label>
+                    <input type="text" id="plateNumber" required>
+                </div>
+                <div class="premium-result-box">
+                    <h4>Estimasi Premi Tahunan Anda:</h4>
+                    <p id="premiumResult">Rp 0</p>
+                </div>
+
+                <button type="submit" class="buy-button">Lanjutkan ke Checkout</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 AsuransiKita. All rights reserved.</p>
+    </footer>
+
+    <script src="js/pembelian-mobil.js"></script>
+    
+</body>
+</html>

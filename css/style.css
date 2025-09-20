@@ -1,0 +1,330 @@
+/* Import Font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Reset CSS dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa; 
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0056b3; 
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.link-text {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.link-text a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+.success-message {
+    color: green;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Styling untuk Halaman Home */
+.home-body {
+    display: block;
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #0056b3;
+    text-decoration: none;
+}
+
+.nav-button {
+    text-decoration: none;
+    color: #007bff;
+    padding: 8px 16px;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+}
+
+.nav-button.signup {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+.nav-button:hover {
+    background-color: #0056b3;
+    color: #ffffff;
+    border-color: #0056b3;
+}
+
+.main-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.hero-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #e9ecef;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    font-size: 2.5em;
+    color: #333;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+.products-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.product-icon {
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #343a40;
+    color: #f8f9fa;
+}
+
+/* Styling Halaman Detail Produk */
+.detail-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.detail-header h2 {
+    text-align: left;
+    font-size: 2.2em;
+}
+
+.provider {
+    font-size: 1.1em;
+    color: #555;
+    margin-top: -15px;
+    margin-bottom: 30px;
+}
+
+.detail-content h3 {
+    font-size: 1.5em;
+    color: #0056b3;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 5px;
+}
+
+.detail-content p, .detail-content ul {
+    line-height: 1.8;
+    color: #333;
+}
+
+.detail-content ul {
+    list-style-position: inside;
+    padding-left: 10px;
+}
+
+.buy-section {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.buy-section p {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+
+.buy-button {
+    width: auto;
+    padding: 15px 40px;
+    font-size: 1.2em;
+}
+
+/* Styling Spesifik untuk Form Pembelian (Ganti yang lama dengan ini) */
+.purchase-form {
+    margin-top: 30px;
+    /* Menggunakan Flexbox untuk layout yang lebih rapi */
+    display: flex;
+    flex-direction: column;
+    gap: 18px; /* Memberi jarak yang konsisten antar form-group */
+}
+
+.form-group {
+    /* Hapus margin-bottom agar 'gap' yang mengatur jarak */
+    margin-bottom: 0; 
+    display: flex;
+    flex-direction: column; /* Label di atas, input di bawah */
+    gap: 8px; /* Jarak antara label dan input */
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    /* Hapus margin-bottom karena sudah diatur oleh 'gap' */
+    margin-bottom: 0; 
+}
+
+/* Style untuk semua jenis input agar seragam */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 12px; /* Sedikit lebih tinggi agar mudah di-klik */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    box-sizing: border-box; /* Pastikan padding tidak menambah lebar */
+}
+
+/* Style untuk grup radio button di form kesehatan */
+.form-group.radio-group {
+    gap: 12px; /* Jarak khusus untuk grup radio */
+}
+
+.radio-options {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Jarak antar pilihan radio */
+}
+
+.radio-options label {
+    font-weight: 400; /* Font lebih tipis untuk pilihan */
+    display: flex;
+    align-items: center;
+    gap: 5px; /* Jarak antara tombol radio dan teksnya */
+    cursor: pointer;
+}

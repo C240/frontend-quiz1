@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Marketplace Asuransi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Login Akun</h2>
+        <div id="message"></div>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <p class="error-message" id="emailError"></p>
+            </div>
+            <div class="form-group">
+                <label for="password">Kata Sandi</label>
+                <input type="password" id="password" name="password" required>
+                <p class="error-message" id="passwordError"></p>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+        <p class="link-text">Belum punya akun? <a href="signup.html">Sign Up di sini</a></p> </div>
+
+    <script src="js/login.js"></script>
+</body>
+</html>
