@@ -1,7 +1,7 @@
-/* Import Font dari Google Fonts */
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 
-/* Reset CSS dasar */
+
 * {
     margin: 0;
     padding: 0;
@@ -92,7 +92,7 @@ button:hover {
     margin-bottom: 15px;
 }
 
-/* Styling untuk Halaman Home */
+
 .home-body {
     display: block;
     background-color: #f8f9fa;
@@ -214,7 +214,7 @@ button:hover {
     color: #f8f9fa;
 }
 
-/* Styling Halaman Detail Produk */
+
 .detail-container {
     background-color: #ffffff;
     padding: 40px;
@@ -272,59 +272,112 @@ button:hover {
     font-size: 1.2em;
 }
 
-/* Styling Spesifik untuk Form Pembelian (Ganti yang lama dengan ini) */
+
 .purchase-form {
     margin-top: 30px;
-    /* Menggunakan Flexbox untuk layout yang lebih rapi */
+    
     display: flex;
     flex-direction: column;
-    gap: 18px; /* Memberi jarak yang konsisten antar form-group */
+    gap: 18px; 
 }
 
 .form-group {
-    /* Hapus margin-bottom agar 'gap' yang mengatur jarak */
+    
     margin-bottom: 0; 
     display: flex;
-    flex-direction: column; /* Label di atas, input di bawah */
-    gap: 8px; /* Jarak antara label dan input */
+    flex-direction: column; 
+    gap: 8px; 
 }
 
 label {
     display: block;
     font-weight: 600;
-    /* Hapus margin-bottom karena sudah diatur oleh 'gap' */
+    
     margin-bottom: 0; 
 }
 
-/* Style untuk semua jenis input agar seragam */
+
 input[type="text"],
 input[type="number"],
 input[type="date"],
 select {
     width: 100%;
-    padding: 12px; /* Sedikit lebih tinggi agar mudah di-klik */
+    padding: 12px; 
     border: 1px solid #ccc;
     border-radius: 5px;
     font-family: 'Poppins', sans-serif;
     font-size: 1rem;
-    box-sizing: border-box; /* Pastikan padding tidak menambah lebar */
+    box-sizing: border-box; 
 }
 
-/* Style untuk grup radio button di form kesehatan */
+
 .form-group.radio-group {
-    gap: 12px; /* Jarak khusus untuk grup radio */
+    gap: 12px; 
 }
 
 .radio-options {
     display: flex;
     align-items: center;
-    gap: 25px; /* Jarak antar pilihan radio */
+    gap: 25px; 
 }
 
 .radio-options label {
-    font-weight: 400; /* Font lebih tipis untuk pilihan */
+    font-weight: 400; 
     display: flex;
     align-items: center;
-    gap: 5px; /* Jarak antara tombol radio dan teksnya */
+    gap: 5px; 
     cursor: pointer;
+}
+
+
+.history-container {
+    max-width: 900px; 
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    font-size: 1rem; 
+    background-color: #ffffff;
+    border-radius: 8px; 
+}
+
+.history-table th, .history-table td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.history-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+}
+
+.history-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.history-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.status {
+    padding: 6px 14px;
+    border-radius: 15px;
+    color: white;
+    font-size: 0.9em;
+    font-weight: 600;
+    text-align: center;
+    display: inline-block;
+}
+
+.status-lunas {
+    background-color: #28a745;
+}
+
+.status-belum-lunas {
+    background-color: #dc3545;
 }

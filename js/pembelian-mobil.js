@@ -17,22 +17,22 @@ document.addEventListener('DOMContentLoaded', () => {
         const carAge = currentYear - year;
         let premiumRate = 0;
 
-        // Logika perhitungan premi sesuai soal
+        
         if (carAge >= 0 && carAge <= 3) {
-            premiumRate = 0.025; // 2.5%
+            premiumRate = 0.025; 
         } else if (carAge > 3 && carAge <= 5) {
             if (price < 200000000) {
-                premiumRate = 0.04; // 4%
+                premiumRate = 0.04; 
             } else {
-                premiumRate = 0.03; // 3%
+                premiumRate = 0.03; 
             }
         } else if (carAge > 5) {
-            premiumRate = 0.05; // 5%
+            premiumRate = 0.05; 
         }
 
         const totalPremium = price * premiumRate;
 
-        // Format ke dalam format Rupiah
+        
         premiumResultEl.textContent = new Intl.NumberFormat('id-ID', {
             style: 'currency',
             currency: 'IDR',
@@ -40,22 +40,22 @@ document.addEventListener('DOMContentLoaded', () => {
         }).format(totalPremium);
     }
 
-    // Hitung premi setiap kali ada perubahan pada input tahun atau harga
+    
     carYearInput.addEventListener('input', calculateCarPremium);
     carPriceInput.addEventListener('input', calculateCarPremium);
 
-    // Mencegah form submit dan mengarah ke halaman checkout
-    // Kode baru untuk pembelian-mobil.js
+    
+    
     form.addEventListener('submit', (e) => {
         e.preventDefault();
         const premiumText = premiumResultEl.textContent;
-        const productName = "Asuransi Mobil"; // Sesuaikan nama produk
+        const productName = "Asuransi Mobil"; 
 
-        // Simpan data ke localStorage untuk dibawa ke halaman checkout
+        
         localStorage.setItem('checkoutProductName', productName);
         localStorage.setItem('checkoutPremium', premiumText);
 
-        // Arahkan ke halaman checkout
+        
         window.location.href = 'checkout.html';
     });
 });
