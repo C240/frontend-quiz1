@@ -40,8 +40,17 @@ document.addEventListener('DOMContentLoaded', () => {
     birthDateInput.addEventListener('change', calculateLifePremium);
     coverageAmountInput.addEventListener('change', calculateLifePremium);
 
+    // Kode baru untuk pembelian-mobil.js
     form.addEventListener('submit', (e) => {
         e.preventDefault();
-        alert('Menuju ke halaman Checkout!');
+        const premiumText = premiumResultEl.textContent;
+        const productName = "Asuransi Jiwa"; // Sesuaikan nama produk
+
+        // Simpan data ke localStorage untuk dibawa ke halaman checkout
+        localStorage.setItem('checkoutProductName', productName);
+        localStorage.setItem('checkoutPremium', premiumText);
+
+        // Arahkan ke halaman checkout
+        window.location.href = 'checkout.html';
     });
 });

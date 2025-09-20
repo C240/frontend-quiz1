@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - AsuransiKita</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-body">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">AsuransiKita</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="detail-container checkout-container">
+            <h2>Ringkasan Pembelian</h2>
+            
+            <div class="checkout-summary">
+                <h3>Detail Produk</h3>
+                <div class="summary-item">
+                    <span class="label">Nama Produk:</span>
+                    <span id="productName" class="value">Memuat...</span>
+                </div>
+                <div class="summary-item summary-total">
+                    <span class="label">Total Pembayaran:</span>
+                    <span id="totalPremium" class="value">Rp 0</span>
+                </div>
+            </div>
+
+            <div class="payment-methods">
+                <h3>Pilih Metode Pembayaran</h3>
+                <form id="paymentForm" class="purchase-form">
+                    <div class="form-group radio-group">
+                        <div class="radio-options">
+                             <label><input type="radio" name="payment" value="va" required> Virtual Account</label>
+                             <label><input type="radio" name="payment" value="cc"> Kartu Kredit</label>
+                             <label><input type="radio" name="payment" value="gopay"> GoPay</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="buy-button">Bayar Sekarang</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <p>&copy; 2025 AsuransiKita. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>

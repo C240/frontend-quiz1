@@ -45,10 +45,17 @@ document.addEventListener('DOMContentLoaded', () => {
     carPriceInput.addEventListener('input', calculateCarPremium);
 
     // Mencegah form submit dan mengarah ke halaman checkout
+    // Kode baru untuk pembelian-mobil.js
     form.addEventListener('submit', (e) => {
         e.preventDefault();
-        // Di sini Anda akan menyimpan data dan mengarah ke halaman checkout
-        alert('Menuju ke halaman Checkout!');
-        // window.location.href = 'checkout.html';
+        const premiumText = premiumResultEl.textContent;
+        const productName = "Asuransi Mobil"; // Sesuaikan nama produk
+
+        // Simpan data ke localStorage untuk dibawa ke halaman checkout
+        localStorage.setItem('checkoutProductName', productName);
+        localStorage.setItem('checkoutPremium', premiumText);
+
+        // Arahkan ke halaman checkout
+        window.location.href = 'checkout.html';
     });
 });

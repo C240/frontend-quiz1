@@ -44,8 +44,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     inputs.forEach(input => input.addEventListener('change', calculateHealthPremium));
     
+    // Kode baru untuk pembelian-mobil.js
     form.addEventListener('submit', (e) => {
         e.preventDefault();
-        alert('Menuju ke halaman Checkout!');
+        const premiumText = premiumResultEl.textContent;
+        const productName = "Asuransi Kesehatan"; // Sesuaikan nama produk
+
+        // Simpan data ke localStorage untuk dibawa ke halaman checkout
+        localStorage.setItem('checkoutProductName', productName);
+        localStorage.setItem('checkoutPremium', premiumText);
+
+        // Arahkan ke halaman checkout
+        window.location.href = 'checkout.html';
     });
 });
